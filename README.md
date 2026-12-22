@@ -87,4 +87,4 @@ All changes land on `main` via pull request with at least 1 approval (enforced b
 - Maxim Raikinakh - project manager
 - Sean Shmilov - infrastructure and cloud
 - Daniel Rusman - Docker
-- Robin - Kubernetes
+- David Robin - Kubernetes
